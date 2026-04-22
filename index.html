@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher's Guide: Lesson 2.6 - Building the Core of Your Project</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        .scroll-container {
+            max-height: 1600px;
+            overflow-y: auto;
+            padding: 20px;
+        }
+        .content-wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .header h1 { margin: 0 0 10px 0; font-size: 2em; }
+        .header .subtitle { font-size: 1.2em; opacity: 0.95; font-weight: 300; }
+        .section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h2 { color: #667eea; border-bottom: 3px solid #667eea; padding-bottom: 10px; margin-top: 0; }
+        h3 { color: #764ba2; margin-top: 20px; }
+        h4 { color: #333; margin-top: 15px; }
+        .key-point { background: #f0f7ff; border-left: 4px solid #667eea; padding: 15px; margin: 15px 0; }
+        .warning { background: #fff3cd; border-left: 4px solid #ffc107; padding: 15px; margin: 15px 0; }
+        .tip { background: #d4edda; border-left: 4px solid #28a745; padding: 15px; margin: 15px 0; }
+        .timing { background: #e7f3ff; padding: 15px; border-radius: 5px; margin: 15px 0; }
+        .new-feature { background: #e8f5e9; border-left: 4px solid #4caf50; padding: 15px; margin: 15px 0; }
+        ul, ol { margin: 10px 0; padding-left: 25px; line-height: 1.6; }
+        li { margin: 8px 0; }
+        .example { background: #f8f9fa; padding: 15px; border-radius: 5px; margin: 15px 0; font-style: italic; }
+        .objectives { background: linear-gradient(to right, #f0f7ff, #e7f3ff); padding: 20px; border-radius: 8px; margin: 20px 0; }
+        p { line-height: 1.6; color: #333; margin: 10px 0; }
+        strong { color: #333; }
+    </style>
+</head>
+<body>
+    <div class="scroll-container">
+        <div class="content-wrapper">
+            <div class="header">
+                <h1>Teacher's Guide: Lesson 2.6</h1>
+                <div class="subtitle">Building the Core of Your Project</div>
+            </div>
+
+            <div class="section objectives">
+                <h2>Lesson Overview</h2>
+                <p><strong>Type:</strong> Project Day - Creative development using editor/ghost writer model</p>
+                <p><strong>Duration:</strong> 50 minutes</p>
+                <p><strong>Prerequisites:</strong> Lesson 1.6 (project launch with editor/ghost writer model), Lessons 2.3-2.5 (AI capabilities and limitations)</p>
+
+                <h3>Learning Objectives</h3>
+                <p>By the end of this lesson, students will be able to:</p>
+                <ol>
+                    <li>Apply insights about AI capabilities from Lessons 2.3-2.5 to creative collaboration</li>
+                    <li>Develop foundational elements (characters, voice, themes) as editorial vision</li>
+                    <li>Direct the AI to generate prose scenes based on their editorial vision</li>
+                    <li>Evaluate AI-generated prose for authenticity and alignment with vision</li>
+                    <li>Maintain editorial control while directing their ghost writer</li>
+                    <li>Save their story artifact to continue working between sessions</li>
+                    <li>Document where the editor/ghost writer collaboration succeeds and struggles</li>
+                </ol>
+            </div>
+
+            <div class="section">
+                <h2>Key Conceptual Goals</h2>
+
+                <div class="key-point">
+                    <strong>Primary Goal:</strong> Students experience both aspects of the developmental editor role: (1) developing editorial vision through brainstorming, and (2) directing a ghost writer to generate prose that brings that vision to life.
+                </div>
+
+                <h3>What Students Should Discover</h3>
+                <ul>
+                    <li><strong>Pattern recognition shows in prose generation:</strong> AI can write character introductions, dialogue, and descriptions because these patterns appear in training data</li>
+                    <li><strong>But understanding lacks:</strong> Generated prose may feel generic or miss emotional nuance because AI doesn't truly understand the vision</li>
+                    <li><strong>Editorial judgment is essential:</strong> Students must evaluate AI-generated prose and request revisions—being an editor, not just accepting output</li>
+                    <li><strong>Saving work between sessions is essential:</strong> The AI has no memory between conversations; students must save generated prose and paste it back in at the start of each new session</li>
+                    <li><strong>Hybrid approach works:</strong> Students can use AI-generated prose AND write some themselves</li>
+                </ul>
+
+                <div class="new-feature">
+                    <strong>NEW THIS LESSON:</strong> Students practice the complete editor/ghost writer workflow:
+                    <ol>
+                        <li>Develop editorial vision (character profiles, etc.)</li>
+                        <li>Direct the AI to generate prose scenes</li>
+                        <li>Evaluate and request revisions</li>
+                        <li>Save story artifact to continue working between sessions</li>
+                    </ol>
+                </div>
+
+                <div class="tip">
+                    <strong>Teaching Philosophy:</strong> This isn't about producing "good" creative work—it's about experiencing the editor/ghost writer dynamic. A student who discovers AI-generated prose doesn't match their vision and articulates why is succeeding. Honest evaluation matters more than impressive output.
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Critical Context: The Editor/Ghost Writer Model</h2>
+
+                <h3>What's Different from Lesson 1.6?</h3>
+                <p>In Lesson 1.6, students were introduced to the model and did initial brainstorming. Today they go deeper:</p>
+                <ul>
+                    <li><strong>Lesson 1.6:</strong> Exploration and idea generation</li>
+                    <li><strong>Lesson 2.6:</strong> Systematic development of core elements PLUS prose generation</li>
+                </ul>
+
+                <p><strong>Today's new element: Students direct the AI to generate actual prose scenes.</strong> This is where they truly experience being an editor—evaluating writing rather than just brainstorming ideas.</p>
+
+                <div class="key-point">
+                    <strong>The Two-Part Workflow:</strong>
+                    <ul>
+                        <li><strong>Rounds 1-2:</strong> Develop editorial vision (brainstorming character profiles, themes, etc.)</li>
+                        <li><strong>Rounds 3-4:</strong> Direct ghost writer (generate prose, evaluate, request revisions)</li>
+                    </ul>
+                    This structure teaches both aspects of the editor role.
+                </div>
+
+                <h3>Connecting to Chapter 2 Learning</h3>
+                <p>Students learned in 2.3-2.5 that AI learns patterns from training data. Today they see this in TWO ways:</p>
+                <ul>
+                    <li><strong>In brainstorming:</strong> AI suggests common character archetypes (pattern recognition)</li>
+                    <li><strong>In prose generation:</strong> AI writes using common phrases and structures from training data</li>
+                </ul>
+
+                <p><strong>The editorial task:</strong> Push beyond generic patterns to create something with authentic vision.</p>
+
+                <div class="tip">
+                    <strong>Frame It:</strong> "Today you'll see AI's pattern recognition in action twice: when it suggests ideas AND when it generates prose. Your job as editor is recognizing what works and what needs revision."
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Preparation</h2>
+
+                <h3>Before Class</h3>
+                <ul>
+                    <li><strong>Review student projects from Lesson 1.6:</strong> Know what students are working on</li>
+                    <li><strong>Test prose generation:</strong> Confirm students can prompt their AI platform to generate prose scenes — try it yourself first</li>
+                    <li><strong>Clarify your platform's save/export workflow:</strong> Know how students will save AI-generated prose before class. If using Claude, the Artifacts feature handles this cleanly. If using ChatGPT or Gemini, students will copy and paste prose into their own document. Either way, establish the procedure before Day 1 of the project.</li>
+                    <li><strong>Have example editorial feedback ready:</strong> Model how to request revisions</li>
+                    <li><strong>Remind students to bring saved work:</strong> If students have been working between Project Days, they should have their story document ready to paste into a new AI conversation</li>
+                </ul>
+
+                <h3>Materials Needed</h3>
+                <ul>
+                    <li>Student devices with access to their AI platform (Claude, ChatGPT, or Gemini) in a separate browser tab</li>
+                    <li>Field journals (continuing from page 166)</li>
+                    <li>Student notes from Lesson 1.6</li>
+                    <li>Story documents from any work done between Project Days — students should paste these into their AI conversation to restore context</li>
+                </ul>
+
+                <div class="tip">
+                    <strong>Platform Note:</strong> If your class uses Claude, the Artifacts feature automatically generates prose as a separate, saveable panel alongside the conversation — this is the most seamless workflow for the two-document system. If using ChatGPT or Gemini, remind students to copy generated prose into their own document (Google Doc, Word, etc.) at the end of every session. Either way, the habit of saving prose between sessions is the essential thing to establish today.
+                </div>
+
+                <div class="timing">
+                    <strong>Timing Breakdown:</strong>
+                    <ul>
+                        <li>0:00-0:05 — Introduction: Editor/ghost writer model + connecting to 2.3-2.5 (5 min)</li>
+                        <li>0:05-0:10 — Part A: Defining core elements (5 min)</li>
+                        <li>0:10-0:15 — Part C: Pre-work reflection/predictions (5 min)</li>
+                        <li>0:15-0:45 — Part D: Four-round collaboration (30 min)
+                            <ul>
+                                <li>Round 1: Develop editorial vision (8 min)</li>
+                                <li>Round 2: Refine vision (7 min)</li>
+                                <li>Round 3: Direct prose generation (10 min)</li>
+                                <li>Round 4: Editorial feedback & revision (5 min)</li>
+                            </ul>
+                        </li>
+                        <li>0:45-0:50 — Part F: Quick team share (5 min)</li>
+                    </ul>
+                    <p><em>Note: Students do Part C reflection during final 10 minutes of work time.</em></p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Lesson Flow</h2>
+
+                <h3>Introduction: The Editor/Ghost Writer Model (0:00-0:05)</h3>
+
+                <h4>Reinforce the Model</h4>
+                <p>Begin by reminding students of their role:</p>
+                <div class="example">
+                    "Remember from Lesson 1.6: You're the developmental editor, the AI is your ghost writer. Last time, you mostly brainstormed. Today you're taking the next step: you'll develop your editorial vision AND direct the AI to generate actual prose scenes. Then you'll evaluate that prose like a real editor would."
+                </div>
+
+                <h4>Define Ghost Writer (Brief Reminder)</h4>
+                <div class="example">
+                    "Quick reminder: A ghost writer writes content based on someone else's ideas. Many 'authored by' books are ghost-written—the credited person provides vision, the ghost writer produces prose. That's your workflow today."
+                </div>
+
+                <h4>Connect to Chapter 2 Learning</h4>
+                <div class="example">
+                    "You've learned that AI recognizes patterns from training data. Today you'll see this in two ways: the AI will suggest common character types when you brainstorm, AND it will write using common phrases when you ask for prose. Your editorial job is pushing beyond generic patterns to create something authentic."
+                </div>
+
+                <p><strong>Set expectations clearly:</strong></p>
+                <ul>
+                    <li>Today you'll develop core elements (characters, voice, themes) as your <strong>editorial vision</strong></li>
+                    <li>You'll direct the AI to <strong>generate prose scenes</strong> showing those elements</li>
+                    <li>You'll <strong>evaluate the prose</strong>—does it match your vision?</li>
+                    <li>You'll <strong>save your generated prose</strong> to continue working between sessions</li>
+                    <li>Documentation in field journal remains the priority</li>
+                </ul>
+
+                <div class="warning">
+                    <strong>Common Misconception:</strong> Students may think "AI writes, I just accept it." Clarify immediately: "You're the EDITOR. You evaluate what the AI generates and request revisions. You're not a passive receiver—you're directing and refining."
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>Part A: Defining Core Elements (0:05-0:10)</h3>
+
+                <h4>Purpose</h4>
+                <p>Students identify what they're developing today before starting work with the AI. This provides focus and direction.</p>
+
+                <h4>What You Do</h4>
+                <p>Direct students to field journals. Give them 5 minutes to:</p>
+                <ul>
+                    <li>Identify their format</li>
+                    <li>Choose core element(s) (characters, voice, theme, etc.)</li>
+                    <li>Write concrete goal: "By end of today, I want to have..."</li>
+                </ul>
+
+                <div class="tip">
+                    <strong>Emphasize the TWO parts:</strong> "Your goal should include BOTH developing your vision AND generating prose. Example: 'Detailed character profile for my protagonist PLUS a 200-word scene introducing them.'"
+                </div>
+
+                <div class="tip">
+                    <strong>Circulate and Check:</strong> Look for:
+                    <ul>
+                        <li><strong>Goals without prose generation:</strong> "Develop character" → Add: "And generate an introduction scene"</li>
+                        <li><strong>Overly ambitious:</strong> "Generate three complete chapters" → Scale down: "One character introduction scene"</li>
+                        <li><strong>Confusion about saving work:</strong> Clarify: "You'll copy the prose the AI generates and save it in your own document"</li>
+                    </ul>
+                </div>
+
+                <h4>Examples of Good Goals</h4>
+                <div class="example">
+                    <strong>Fiction:</strong> "Character profile for my protagonist + 200-word scene where they make a difficult decision"<br>
+                    <strong>Drama:</strong> "Develop two characters in conflict + generate opening dialogue that shows their tension"<br>
+                    <strong>Poetry:</strong> "Define my speaker's voice + generate two short poems showing that voice"
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>Part C: Pre-Work Reflection (0:10-0:15)</h3>
+
+                <h4>Why This Matters</h4>
+                <p>Predicting AI's strengths/weaknesses creates baseline for later comparison.</p>
+
+                <h4>The Four Prediction Prompts</h4>
+                <p>Students write predictions:</p>
+                <ul>
+                    <li>The AI will probably help me by...</li>
+                    <li>The AI will probably struggle with...</li>
+                    <li>To get good results, I should...</li>
+                    <li><strong>NEW:</strong> When the AI generates prose, I predict...</li>
+                </ul>
+
+                <div class="new-feature">
+                    <strong>The fourth question is new</strong> and focuses on prose evaluation: Will AI-generated writing match their vision? Be too generic? Need revision?
+                </div>
+
+                <div class="tip">
+                    <strong>Listen For:</strong> Predictions that connect to Lessons 2.3-2.5:
+                    <ul>
+                        <li>"The AI will probably give me common character types because of training data patterns"</li>
+                        <li>"The prose might feel generic like the knock-knock jokes that sounded similar"</li>
+                        <li>"I need to give specific direction like we learned in 2.5"</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>Part D: Four-Round Collaboration (0:15-0:45)</h3>
+
+                <h4>Overview: Your Role</h4>
+                <p>For 30 minutes, students work through four rounds. Your job:</p>
+                <ul>
+                    <li><strong>Circulate constantly</strong></li>
+                    <li><strong>Monitor timing</strong> — call out when to move to next round</li>
+                    <li><strong>Read prose over shoulders</strong> — see what the AI generates</li>
+                    <li><strong>Coach editorial thinking</strong> — help students evaluate quality</li>
+                    <li><strong>Check saving habits</strong> — ensure students save generated prose before ending session</li>
+                </ul>
+
+                <div class="warning">
+                    <strong>NEW Challenge:</strong> Prose generation takes longer than brainstorming. Students may want to skip Rounds 3-4 because they're "done" after brainstorming. Insist they generate prose: "You haven't experienced being an editor yet if you haven't evaluated AI-generated writing."
+                </div>
+
+                <h4>Round 1: Developing Editorial Vision (~8 minutes)</h4>
+
+                <p><strong>What Students Do:</strong> Develop character profiles, voice descriptions, or thematic elements through brainstorming with the AI. This becomes their editorial vision.</p>
+
+                <p><strong>Common Problems and Solutions:</strong></p>
+
+                <p><em>Problem: Student asks the AI to write a scene immediately without developing vision first</em></p>
+                <div class="example">
+                    Student: "Write me an opening scene"<br>
+                    <strong>Your intervention:</strong> "Hold on—you're skipping the editorial work. First develop your VISION: Who is this character? What do you want the scene to SHOW? Once you know that, THEN direct the prose."
+                </div>
+
+                <p><em>Problem: The AI gives stereotypical character suggestions</em></p>
+                <div class="example">
+                    <strong>Your intervention:</strong> "Those are pretty standard archetypes, right? That's pattern recognition from training data. For Round 2, push for something less common: 'Give me character traits that would be unusual for this genre.'"
+                </div>
+
+                <p><strong>What to Celebrate:</strong> Students who develop detailed profiles before moving to prose generation.</p>
+
+                <h4>Round 2: Refining Editorial Vision (~7 minutes)</h4>
+
+                <p><strong>What Students Do:</strong> Take promising elements from Round 1 and refine the editorial vision with more specificity.</p>
+
+                <p><strong>Watch for editorial control:</strong></p>
+                <ul>
+                    <li><strong>Strong:</strong> "I like the art restorer idea but want her morally ambiguous. What personality traits would make her sympathetic despite questionable ethics?"</li>
+                    <li><strong>Weak:</strong> "Give me more character ideas" (not refining, just asking for more)</li>
+                </ul>
+
+                <div class="tip">
+                    <strong>Coaching move:</strong> "You've brainstormed enough. Time to DECIDE. Pick one direction and commit. You're the editor—make an editorial decision. You can revise later."
+                </div>
+
+                <h4>Round 3: Directing Ghost Writer — Prose Generation (~10 minutes)</h4>
+
+                <div class="new-feature">
+                    <strong>THIS IS THE KEY NEW ELEMENT:</strong> Students now direct the AI to generate actual prose based on their vision. This is where they truly experience being an editor.
+                </div>
+
+                <p><strong>What Students Do:</strong> Give the AI specific scene direction and ask for prose generation.</p>
+
+                <p><strong>Good scene direction includes:</strong></p>
+                <ul>
+                    <li>Length (e.g., "200 words")</li>
+                    <li>What happens (e.g., "character looking at stolen painting")</li>
+                    <li>Tone (e.g., "reflective but unsettled")</li>
+                    <li>What to show (e.g., "her conflicted feelings through actions, not thoughts")</li>
+                </ul>
+
+                <div class="example">
+                    <strong>Strong prompt:</strong> "Based on the character we developed, write a 200-word scene where the grandmother is alone with the stolen painting. Tone should be quietly tense. Show her conflict through what she does and looks at, not through explicit internal thoughts."<br><br>
+                    <strong>Weak prompt:</strong> "Write a scene with my character" (no specifics)
+                </div>
+
+                <p><strong>After the AI generates prose:</strong></p>
+                <ul>
+                    <li>Students READ IT CAREFULLY</li>
+                    <li>Students EVALUATE against their vision:
+                        <ul>
+                            <li>Does it match what I imagined?</li>
+                            <li>What works well?</li>
+                            <li>What doesn't match my vision?</li>
+                            <li>Is it too generic?</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <div class="tip">
+                    <strong>Your Role — Coach Editorial Judgment:</strong>
+                    <ul>
+                        <li>"Read that scene aloud quietly. Does it SOUND like your vision?"</li>
+                        <li>"Point to one sentence that works really well. Why does it work?"</li>
+                        <li>"Point to one part that feels off. Why doesn't it match your vision?"</li>
+                        <li>"If you were a professional editor, what feedback would you give?"</li>
+                    </ul>
+                </div>
+
+                <p><strong>Common Problems:</strong></p>
+
+                <p><em>Problem: Student accepts AI prose without evaluation</em></p>
+                <div class="example">
+                    Student: "Done! It's good."<br>
+                    <strong>Your intervention:</strong> "Really read it. Does every sentence match your vision? What would make it better? You're the editor—evaluate critically."
+                </div>
+
+                <p><em>Problem: Generated prose is too generic</em></p>
+                <div class="example">
+                    <strong>Your intervention:</strong> "That's the AI pulling from common patterns. Notice it used phrases like 'her heart raced'—typical training data patterns. For Round 4, direct the AI to revise with more specific, unusual details."
+                </div>
+
+                <p><em>Problem: Generated prose doesn't match vision at all</em></p>
+                <div class="example">
+                    <strong>Your intervention:</strong> "Good discovery! This is exactly why you're the editor. The AI didn't understand your vision. What was missing from your direction? How can you be more explicit in Round 4?"
+                </div>
+
+                <h4>Round 4: Editorial Feedback & Revision (~5 minutes)</h4>
+
+                <p><strong>What Students Do:</strong> Give the AI specific editorial feedback and request revisions, like a real editor would.</p>
+
+                <div class="example">
+                    <strong>Good editorial feedback:</strong> "The imagery of the painting itself works well. But the grandmother's emotions feel too explicit. Revise to show her conflict through her physical actions—how she touches the frame, steps closer then back—rather than stating her feelings."<br><br>
+                    <strong>Weak feedback:</strong> "Make it better" (not specific)
+                </div>
+
+                <p><strong>Students then:</strong></p>
+                <ol>
+                    <li>Receive revised prose</li>
+                    <li>Evaluate again: Is this closer to their vision?</li>
+                    <li><strong>Save the generated prose</strong> — copy it into their story document before ending the session</li>
+                </ol>
+
+                <div class="new-feature">
+                    <strong>SAVING PROSE — Critical Step:</strong>
+                    <ul>
+                        <li>Students must save their generated prose before ending the session</li>
+                        <li><strong>Claude users:</strong> The Artifacts panel displays prose as a separate saveable document — students can download it or copy from the panel</li>
+                        <li><strong>ChatGPT / Gemini users:</strong> Students copy and paste the prose into their own document (Google Doc, Word, etc.)</li>
+                        <li>Remind students: "The AI has no memory between conversations. Your saved document is how you maintain continuity — next Project Day, paste your story into the new conversation so the AI knows where you left off."</li>
+                    </ul>
+                </div>
+
+                <div class="warning">
+                    <strong>Time Management:</strong> Prose generation and evaluation take time. After 20 minutes, announce: "You should be starting Round 3 now—time to generate prose." After 28 minutes: "You have 2 minutes to save your prose before we wrap up."
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>Part C: Critical Reflection (Final 10 min of work time)</h3>
+
+                <p>Students complete reflection after Round 4 or during final 10 minutes.</p>
+
+                <h4>The Seven Reflection Questions</h4>
+                <ol>
+                    <li>What did the AI do well today?</li>
+                    <li>What did the AI struggle with?</li>
+                    <li>How does this connect to Lessons 2.3-2.5?</li>
+                    <li>Who's driving this project—me or the AI?</li>
+                    <li>What's different about creating with AI vs. alone?</li>
+                    <li><strong>NEW:</strong> What was it like to evaluate AI-generated prose instead of writing it myself?</li>
+                    <li><strong>NEW:</strong> What would I change about the prose if I were editing it offline?</li>
+                </ol>
+
+                <div class="new-feature">
+                    <strong>Questions 6-7 are new</strong> and focus specifically on the editorial experience of evaluating prose rather than generating it.
+                </div>
+
+                <h4>What Good Reflection on Prose Generation Looks Like</h4>
+                <div class="example">
+                    <strong>Question 6 — Strong Answer:</strong> "Evaluating AI prose felt weird at first because I'm used to writing myself. But it was actually easier in some ways—I could focus on whether it matched my vision without worrying about finding the right words. I noticed the AI used cliché phrases like 'her heart pounded' which made it feel generic. As an editor, I could see that clearly. But it also had good sensory details about the painting frame that I wouldn't have thought of. The hard part was articulating what needed to change."<br><br>
+                    <strong>Weak answer:</strong> "It was interesting."
+                </div>
+
+                <div class="tip">
+                    <strong>As you circulate during reflection:</strong>
+                    <ul>
+                        <li>Look for specific examples from their prose</li>
+                        <li>Push for connections to training data: "Why do you think the AI wrote it that way?"</li>
+                        <li>Encourage honesty about editorial control: "Did YOU direct the prose, or did you accept whatever the AI gave you?"</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>Part F: Quick Team Share (0:45-0:50)</h3>
+
+                <h4>Updated Sharing Prompts</h4>
+                <p>Students share four things:</p>
+                <ol>
+                    <li>One element of my project that came together today</li>
+                    <li>One moment where the AI was surprisingly helpful</li>
+                    <li>One moment where the AI fell short</li>
+                    <li><strong>NEW:</strong> What it was like to direct the AI to generate prose — did it match your vision?</li>
+                </ol>
+
+                <p><strong>While students share, listen for:</strong></p>
+                <ul>
+                    <li>Common experiences with prose generation (generic phrases? good at dialogue? struggled with emotion?)</li>
+                    <li>Whether students felt like editors or just acceptors of AI output</li>
+                    <li>Successful editorial feedback strategies</li>
+                    <li>Any issues with saving prose or maintaining continuity</li>
+                </ul>
+
+                <div class="tip">
+                    <strong>Optional Whole-Class Poll:</strong> "How many saved your story prose successfully? How many felt the AI-generated prose matched your vision well? Somewhat? Not really?" This gives you quick feedback on both technical and pedagogical success.
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Assessment Guidance</h2>
+
+                <h3>What You're Actually Grading</h3>
+                <p>Remember: Quality of creative work doesn't matter. You're assessing:</p>
+                <ul>
+                    <li><strong>Completion of workflow:</strong> Did they develop vision AND generate prose?</li>
+                    <li><strong>Editorial thinking:</strong> Did they evaluate AI prose critically?</li>
+                    <li><strong>Documentation:</strong> Did they record the process in field journals?</li>
+                    <li><strong>Reflection quality:</strong> Did they think critically about the editor/ghost writer experience?</li>
+                    <li><strong>Saving habit:</strong> Did they save their prose for continuity?</li>
+                </ul>
+
+                <h3>Using the 1-2-3-4 Mastery System</h3>
+                <p><strong>4 points (Exceeds):</strong></p>
+                <ul>
+                    <li>Complete documentation of all four rounds including prose generation</li>
+                    <li>Detailed evaluation of AI-generated prose with specific examples</li>
+                    <li>Strong editorial feedback given to the AI with clear revision requests</li>
+                    <li>Thoughtful reflection connecting to Lessons 2.3-2.5 and addressing all 7 questions</li>
+                    <li>Successfully saved story prose</li>
+                </ul>
+
+                <p><strong>3 points (Meets):</strong></p>
+                <ul>
+                    <li>Documentation of all four rounds</li>
+                    <li>Basic evaluation of AI prose (identified what worked/didn't work)</li>
+                    <li>Gave some editorial feedback</li>
+                    <li>Adequate reflection on most questions</li>
+                    <li>Saved prose</li>
+                </ul>
+
+                <p><strong>2 points (Developing):</strong></p>
+                <ul>
+                    <li>Incomplete documentation (maybe skipped prose generation)</li>
+                    <li>Minimal evaluation of AI prose or accepted without critique</li>
+                    <li>Weak or absent editorial feedback</li>
+                    <li>Brief reflection without connecting to course concepts</li>
+                    <li>May have forgotten to save prose</li>
+                </ul>
+
+                <p><strong>1 point (Beginning):</strong></p>
+                <ul>
+                    <li>Minimal work completed</li>
+                    <li>No prose generation attempted</li>
+                    <li>No evaluation of AI output</li>
+                    <li>Very brief or absent reflection</li>
+                    <li>Did not save prose</li>
+                </ul>
+
+                <div class="warning">
+                    <strong>Do NOT Grade:</strong>
+                    <ul>
+                        <li>Quality of the AI-generated prose</li>
+                        <li>Quality of their character profile or editorial vision</li>
+                        <li>Whether their story is "good"</li>
+                        <li>Whether they "liked" AI prose (negative evaluations are fine!)</li>
+                        <li>Grammar/spelling in field journal</li>
+                    </ul>
+                </div>
+
+                <h3>Red Flags Specific to This Lesson</h3>
+                <ul>
+                    <li><strong>Student skips prose generation:</strong> Stops after brainstorming, doesn't experience being an editor</li>
+                    <li><strong>Student accepts AI prose without evaluation:</strong> Not thinking like an editor</li>
+                    <li><strong>Student doesn't save prose:</strong> Will lose continuity next session</li>
+                    <li><strong>Student gives vague editorial feedback:</strong> "Make it better" instead of specific revision requests</li>
+                    <li><strong>Student's reflection ignores the editorial aspect:</strong> Treats it like a traditional writing assignment</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Common Challenges & Solutions</h2>
+
+                <h3>Challenge 1: "I don't want AI to write my story"</h3>
+                <p><strong>Why this happens:</strong> Student misunderstands the assignment or feels AI use is "cheating"</p>
+                <p><strong>Solution:</strong></p>
+                <div class="example">
+                    "You're learning to be an EDITOR, not a traditional writer. Professional editors work with ghost writers all the time—it's a real skill. Plus, you can write some prose yourself too! The point is learning to EVALUATE and DIRECT AI-generated content. That's the literacy skill we're building."
+                </div>
+
+                <h3>Challenge 2: "The AI prose is terrible/generic"</h3>
+                <p><strong>Why this happens:</strong> The AI is generating from common training data patterns</p>
+                <p><strong>Solution:</strong></p>
+                <div class="example">
+                    "Excellent editorial observation! That's exactly what you should notice. Document this: WHY is it generic? What specific phrases or choices feel clichéd? Then give the AI specific feedback to revise. That's your job as editor—recognizing problems and directing improvements."
+                </div>
+                <p>Frame this as successful editorial judgment, not failure.</p>
+
+                <h3>Challenge 3: "The AI prose doesn't match my vision at all"</h3>
+                <p><strong>Why this happens:</strong> Student's scene direction wasn't specific enough, or the AI missed the nuance</p>
+                <p><strong>Solution:</strong></p>
+                <div class="example">
+                    "Good! You're discovering that the AI needs VERY specific direction. Look at your prompt—what was missing? What didn't you tell it? Try again in Round 4 with more explicit direction. Or, if you were very specific and the AI still missed it, that reveals AI's limitations with nuance. Document that discovery!"
+                </div>
+
+                <h3>Challenge 4: "I finished all rounds in 15 minutes"</h3>
+                <p><strong>Why this happens:</strong> Student is rushing, not actually evaluating prose</p>
+                <p><strong>Solution:</strong></p>
+                <div class="example">
+                    "Show me the prose the AI generated. Read it aloud to me. Now tell me: Does EVERY SENTENCE match your vision? What would you change? What editorial feedback would a professional editor give? You need to evaluate deeply, not just skim."
+                </div>
+
+                <h3>Challenge 5: "I don't know how to save my prose"</h3>
+                <p><strong>Why this happens:</strong> Student unfamiliar with the workflow for their platform</p>
+                <p><strong>Solution:</strong></p>
+                <ul>
+                    <li><strong>Claude:</strong> Click the copy icon on the Artifact panel, or download it directly</li>
+                    <li><strong>ChatGPT / Gemini:</strong> Select all the generated prose, copy it, paste into a Google Doc or Word document, save the file</li>
+                    <li>Remind: "Give it a filename you'll recognize — your name and the lesson number works fine"</li>
+                    <li>Have them show you the saved file before they leave class</li>
+                </ul>
+
+                <h3>Challenge 6: "My prose generation prompt was too vague and I got bad results"</h3>
+                <p><strong>Why this happens:</strong> Learning curve on scene direction</p>
+                <p><strong>Solution:</strong></p>
+                <div class="example">
+                    "That's valuable learning! Document what happened. Now try again with more specifics: What should happen in the scene? What tone? What should it SHOW? Length? This is exactly why Chapter 3 focuses on prompt engineering—you're learning through experience."
+                </div>
+
+                <h3>Challenge 7: Poetry students struggle with prose generation</h3>
+                <p><strong>Why this happens:</strong> Poems aren't "scenes"</p>
+                <p><strong>Solution:</strong></p>
+                <div class="example">
+                    "Instead of 'scene,' ask the AI to generate a short poem (8-12 lines) using the voice and imagery you developed. Then evaluate: Does it sound like the speaker you envisioned? Is the imagery fresh or clichéd? That's your editorial work."
+                </div>
+
+                <h3>Challenge 8: "The AI prose has a sentence I really like—can I use it?"</h3>
+                <p><strong>Why this happens:</strong> Confusion about ownership and hybrid approach</p>
+                <p><strong>Solution:</strong></p>
+                <div class="example">
+                    "Absolutely! You're the editor—you decide what to keep. You can use AI prose exactly as generated, edit it heavily, mix it with your own writing, or start from scratch. That's the hybrid approach. Your story document is yours to shape however you want."
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Differentiation Strategies</h2>
+
+                <h3>For Advanced Students</h3>
+                <ul>
+                    <li><strong>Multiple iterations:</strong> "Generate three different versions of the same scene. Compare them. Which works best? Why?"</li>
+                    <li><strong>Deep editorial analysis:</strong> "Annotate the AI prose sentence by sentence. Mark what works (green) and what doesn't (red). Write specific revision notes."</li>
+                    <li><strong>Meta-awareness:</strong> "Analyze: What patterns from training data can you identify in this prose? What phrases are clichés?"</li>
+                    <li><strong>Write comparison:</strong> "Now write the same scene yourself. Compare yours to the AI's. What's different?"</li>
+                </ul>
+
+                <h3>For Struggling Students</h3>
+                <ul>
+                    <li><strong>Simplify scope:</strong> "Just develop one character and generate one short scene (100 words)"</li>
+                    <li><strong>Provide templates:</strong> "Scene direction template: 'Write a [length] scene where [character] [action]. Tone should be [adjective]. Show [specific thing].'"</li>
+                    <li><strong>Model evaluation:</strong> Sit with them, read AI prose together, think aloud about what works/doesn't</li>
+                    <li><strong>Lower editorial bar:</strong> "Just identify ONE thing you'd change. What is it? How would you change it?"</li>
+                </ul>
+
+                <h3>For Students Who Finish Early</h3>
+                <ul>
+                    <li>"Generate a second scene from a different character's perspective"</li>
+                    <li>"Revise the AI prose yourself offline—make it better"</li>
+                    <li>"Write a detailed editorial memo to the AI explaining everything that needs revision and why"</li>
+                    <li>"Ask the AI to generate the scene in two different styles. Which better fits your vision?"</li>
+                </ul>
+
+                <h3>For Different Project Types</h3>
+                <ul>
+                    <li><strong>Fiction:</strong> Character introduction scenes work well</li>
+                    <li><strong>Drama:</strong> Generate opening dialogue between two characters</li>
+                    <li><strong>Poetry:</strong> Generate 2-3 short poems in the voice developed</li>
+                    <li><strong>Hybrid/Experimental:</strong> Generate the opening/hook based on the concept developed</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>After the Lesson</h2>
+
+                <h3>Review Student Work — New Focus Areas</h3>
+                <p>Scan field journals for:</p>
+                <ul>
+                    <li><strong>Quality of editorial evaluation:</strong> Did students critique AI prose thoughtfully?</li>
+                    <li><strong>Specificity of editorial feedback:</strong> Vague ("make it better") or specific ("remove cliché phrases, add sensory details")?</li>
+                    <li><strong>Understanding of editor role:</strong> Do reflections show they grasp the developmental editor concept?</li>
+                    <li><strong>Saving habits:</strong> Did students save their prose for continuity next session?</li>
+                    <li><strong>Connection to training data:</strong> Do they recognize AI patterns in generated prose?</li>
+                </ul>
+
+                <h3>Prepare for Next Lessons</h3>
+                <p>Today's prose generation experiences set up:</p>
+                <ul>
+                    <li><strong>Lesson 2.7:</strong> Use examples of AI-generated prose to discuss training data patterns</li>
+                    <li><strong>Chapter 3:</strong> Students now understand WHY prompt engineering matters—they struggled with vague scene directions</li>
+                    <li><strong>Next Project Day (3.9):</strong> Students will paste saved prose into a new conversation to restore context and continue building</li>
+                </ul>
+
+                <div class="tip">
+                    <strong>Save Examples:</strong> Screenshot or note particularly interesting examples of AI-generated prose (both good and problematic) to use in future discussions about AI capabilities.
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Key Takeaways for Teachers</h2>
+
+                <div class="key-point">
+                    <strong>This is about editorial judgment, not writing ability.</strong> Students who critically evaluate AI prose and articulate what doesn't work are succeeding, even if the prose itself is mediocre.
+                </div>
+
+                <div class="key-point">
+                    <strong>Saving prose between sessions is pedagogically important.</strong> The habit of copying, saving, and re-pasting their story document makes the editor/ghost writer relationship tangible and teaches real workflow. Don't let students skip this step.
+                </div>
+
+                <div class="key-point">
+                    <strong>Prose generation reveals AI limitations clearly.</strong> Generic phrases, clichés, and mismatched tone make training data patterns visible. This is excellent learning material.
+                </div>
+
+                <div class="key-point">
+                    <strong>Students need coaching on editorial feedback.</strong> "Make it better" isn't editorial direction. Model specific revision requests: "Remove this cliché phrase, add more sensory detail here, make the tone less explicit."
+                </div>
+
+                <div class="key-point">
+                    <strong>The hybrid approach reduces anxiety.</strong> Knowing they CAN write some themselves makes students more willing to try AI generation. Emphasize flexibility.
+                </div>
+
+                <div class="key-point">
+                    <strong>Connect everything to Chapter 2 learning.</strong> When AI prose uses common phrases, that's pattern recognition from training data. When scene direction matters, that's structure improving AI responses. Make these connections explicit.
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
